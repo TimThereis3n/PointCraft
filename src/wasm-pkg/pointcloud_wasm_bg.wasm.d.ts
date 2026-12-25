@@ -1,0 +1,35 @@
+/* tslint:disable */
+/* eslint-disable */
+export const memory: WebAssembly.Memory;
+export const __wbg_icppair_free: (a: number, b: number) => void;
+export const __wbg_icpstepresult_free: (a: number, b: number) => void;
+export const __wbg_parsedpointcloud_free: (a: number, b: number) => void;
+export const __wbg_ransacplaneresult_free: (a: number, b: number) => void;
+export const compute_bounds: (a: number, b: number) => [number, number];
+export const estimate_normals_and_curvature: (a: number, b: number, c: number) => [number, number];
+export const filter_by_mask: (a: number, b: number, c: number, d: number, e: number) => [number, number];
+export const generate_icp_demo_pair: (a: number) => number;
+export const generate_preset_cloud: (a: number, b: number, c: number, d: number) => [number, number];
+export const icp_step: (a: number, b: number, c: number, d: number, e: number, f: number) => number;
+export const icppair_source: (a: number) => [number, number];
+export const icppair_target: (a: number) => [number, number];
+export const icpstepresult_delta_angle_deg: (a: number) => number;
+export const icpstepresult_delta_trans: (a: number) => number;
+export const icpstepresult_matched_count: (a: number) => number;
+export const icpstepresult_rmse: (a: number) => number;
+export const icpstepresult_transformed_source: (a: number) => [number, number];
+export const parse_point_cloud_bytes: (a: number, b: number) => [number, number, number];
+export const parsedpointcloud_colors: (a: number) => [number, number];
+export const parsedpointcloud_has_colors: (a: number) => number;
+export const parsedpointcloud_points: (a: number) => [number, number];
+export const ransac_plane_segmentation: (a: number, b: number, c: number, d: number) => number;
+export const ransacplaneresult_inlier_count: (a: number) => number;
+export const ransacplaneresult_inlier_mask: (a: number) => [number, number];
+export const ransacplaneresult_plane_params: (a: number) => [number, number];
+export const statistical_outlier_removal: (a: number, b: number, c: number, d: number) => [number, number];
+export const voxel_downsample: (a: number, b: number, c: number) => [number, number];
+export const __wbindgen_externrefs: WebAssembly.Table;
+export const __wbindgen_malloc: (a: number, b: number) => number;
+export const __wbindgen_free: (a: number, b: number, c: number) => void;
+export const __externref_table_dealloc: (a: number) => void;
+export const __wbindgen_start: () => void;

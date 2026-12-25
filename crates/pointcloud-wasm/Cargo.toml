@@ -1,0 +1,19 @@
+[package]
+name = "pointcloud-wasm"
+version = "0.1.0"
+edition = "2021"
+description = "High-performance 3D point cloud processing engine (KD-Tree, Voxel Grid, SOR, Normals/Curvature, RANSAC, Horn-ICP, PLY parser) compiled to WebAssembly"
+
+[lib]
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+wasm-bindgen = "=0.2.131"
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1
+
+[package.metadata.wasm-pack.profile.release]
+wasm-opt = false
