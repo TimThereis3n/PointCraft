@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PointCraft — 浏览器端 3D 点云在线工作台</title>
+    <meta
+      name="description"
+      content="PointCraft 是基于 Rust、WebAssembly 与 Three.js 的高精度浏览器端 3D 点云在线工作台，支持体素下采样、SOR 统计滤波、PCA 法线与曲率估计、RANSAC 平面分割、动态 ICP 配准与三维点对点测距。"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

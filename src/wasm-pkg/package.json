@@ -1,0 +1,16 @@
+{
+  "name": "pointcloud-wasm",
+  "type": "module",
+  "description": "High-performance 3D point cloud processing engine (KD-Tree, Voxel Grid, SOR, Normals/Curvature, RANSAC, Horn-ICP, PLY parser) compiled to WebAssembly",
+  "version": "0.1.0",
+  "files": [
+    "pointcloud_wasm_bg.wasm",
+    "pointcloud_wasm.js",
+    "pointcloud_wasm.d.ts"
+  ],
+  "main": "pointcloud_wasm.js",
+  "types": "pointcloud_wasm.d.ts",
+  "sideEffects": [
+    "./snippets/*"
+  ]
+}
